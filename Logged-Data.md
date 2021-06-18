@@ -12,6 +12,6 @@ We provide research insights through the collection of various data via the Digi
 
 
 ## Useful Tips for Developers and Users
-Many of these data collection utilities may only be accessible in [Chrome Developer Mode] (https://www.chromium.org/chromium-os/how-tos-and-troubleshooting/debugging-3g).
+Many of these data collection utilities may only be accessible in [Chrome Developer Mode](https://www.chromium.org/chromium-os/how-tos-and-troubleshooting/debugging-3g).
 
 [Cron jobs on Chrome OS](https://stackoverflow.com/questions/29722456/cron-and-crouton-chromebox)
